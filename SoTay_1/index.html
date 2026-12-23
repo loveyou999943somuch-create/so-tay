@@ -17,7 +17,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#f1f5ff,#0c1230);--card:light-dark(#fff,#161e46);--ink:light-dark(#14204d,#eef1ff);--soft:light-dark(#56628f,#a9b4e0);--line:light-dark(#e4eafb,#2a3465);--fill:light-dark(#eaf0ff,#212b5c);--main:light-dark(#2563eb,#3f6fe8);--link:light-dark(#1d52cf,#a5c0ff);--mark:#ff9fcb;--pink:light-dark(#ffdcec,#51264d);--red:light-dark(#c81e4a,#ff95ae);--sh:0 10px 30px light-dark(#2b4fb01c,#00000040)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;padding-bottom:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;padding-bottom:120px;min-height:calc(100vh + 60px)}
 h1,h2,h3,p{margin:0}h1,h2,.big{font-family:Lexend,'Be Vietnam Pro',sans-serif;letter-spacing:-.015em}h1{font-size:clamp(28px,5vw,40px);line-height:1.1;font-weight:700}h2{font-size:20px;line-height:1.25;font-weight:600}
 small,.s{font-size:14px;color:var(--soft)}
 button,input,select{font:inherit;color:inherit}
@@ -68,7 +68,7 @@ nav a[aria-current]{background:var(--main);color:#fff}
   <style>.fl{display:flex;flex-wrap:wrap;gap:8px}.fl input,.fl select{flex:1 1 150px}input:not([type=checkbox]),select{min-height:44px;width:100%;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:8px 14px;font-size:16px}
   .ck{width:26px;height:26px;min-height:0;padding:0;border:2px solid var(--link);border-radius:50%;background:none;position:relative;flex:none}.ck::after{content:"";position:absolute;inset:-11px}.ck[aria-pressed=true]{background:var(--main) linear-gradient(#fff,#fff) center/12px 4px no-repeat}
   .done b{text-decoration:line-through;color:var(--soft)}h3{font-size:16px;margin:20px 0 0;color:var(--soft);font-weight:600}</style>
-  <div class="fl"><input id="q" type="search" placeholder="Tìm việc hoặc môn" aria-label="Tìm việc"><select id="flt" aria-label="Lọc"><option value="todo">Chưa xong</option><option value="done">Đã xong</option></select></div>
+  <div class="fl"><input id="q" type="search" placeholder="Tìm việc, môn" aria-label="Tìm việc"><select id="flt" aria-label="Lọc"><option value="todo">Chưa xong</option><option value="done">Đã xong</option></select></div>
   <div id="tasks"></div></div>
   <div class="sec"><h2>Lịch tự xếp 7 ngày tới</h2><p class="s">Xếp theo hạn gần nhất, tránh giờ học, nghỉ 10 phút giữa các lượt. Khung giờ tự học đổi trong Cài đặt.</p><div id="plan"></div></div>
 </div></section>
